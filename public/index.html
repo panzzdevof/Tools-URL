@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#050907">
+  <meta name="description" content="Tools URL By Panz — media utility futuristik untuk file yang Anda miliki atau berhak unduh.">
+  <title>Tools URL By Panz — Media Utility</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="#"><span class="brand-mark">P<span>↗</span></span><span><b>TOOLS URL</b><small>BY PANZ</small></span></a>
+    <nav><a href="#tools">Tools</a><a href="#how">How it works</a><a href="#about">About</a></nav>
+    <span class="status"><i></i> SYSTEM READY</span>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="eyebrow"><span></span> PANZ MEDIA UTILITY / V1.0</div>
+      <h1>YOUR URL.<br><em>YOUR MEDIA.</em></h1>
+      <p class="hero-copy">A clean, fast workspace for media links and files you own or are authorized to download.</p>
+
+      <section class="panel" id="tools" aria-label="Media URL tool">
+        <div class="panel-head"><div><span class="mini-label">01 / INPUT SOURCE</span><h2>Drop your link<span class="green">.</span></h2></div><span class="secure">⌁ SECURE INPUT</span></div>
+        <label class="sr-only" for="urlInput">Paste media URL</label>
+        <div class="url-field"><span class="link-icon">↗</span><input id="urlInput" type="url" placeholder="Paste your HTTPS media URL here..." autocomplete="url"><button id="pasteBtn" class="paste-btn" type="button">PASTE</button></div>
+        <div class="platforms" aria-label="Recognized platforms"><span class="platform-tag">YouTube</span><span class="platform-tag">TikTok</span><span class="platform-tag">Instagram</span><span class="platform-tag">Facebook</span><span class="platform-tag">More</span></div>
+        <div class="divider"></div>
+        <div class="panel-head options-head"><div><span class="mini-label">02 / DOWNLOAD PREFERENCE</span><h3>Choose your output</h3></div><span class="optional">OPTIONAL</span></div>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="variant" value="watermark" checked><span class="radio-ui"></span><span class="choice-copy"><b>With watermark</b><small>Keep original creator branding</small></span><span class="quality">HD*</span></label>
+          <label class="choice"><input type="radio" name="variant" value="original"><span class="radio-ui"></span><span class="choice-copy"><b>Original / no added watermark</b><small>Only for authorized original files</small></span><span class="quality">HD*</span></label>
+        </div>
+        <button id="processBtn" class="primary-btn" type="button"><span>CHECK URL</span><b>↗</b></button>
+        <div id="result" class="result" role="status" aria-live="polite" hidden></div>
+        <p class="fineprint">*HD depends on the source file. This tool does not remove existing watermarks or bypass platform restrictions.</p>
+      </section>
+      <div class="hero-foot"><span>BUILT FOR THE OPEN WEB</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="feature-section wrap" id="how">
+      <div class="section-kicker">[ THE WORKFLOW ]</div><h2>Less friction.<br><em>More control.</em></h2>
+      <div class="feature-grid">
+        <article class="feature-card"><span>01</span><div class="feature-icon">⌁</div><h3>Paste a URL</h3><p>Start with an HTTPS media link from a source you are allowed to use.</p></article>
+        <article class="feature-card"><span>02</span><div class="feature-icon">◈</div><h3>Check the source</h3><p>We validate the source and whether its host is enabled for direct media delivery.</p></article>
+        <article class="feature-card"><span>03</span><div class="feature-icon">↓</div><h3>Save your file</h3><p>Download supported direct video files with a clear, predictable flow.</p></article>
+      </div>
+    </section>
+
+    <section class="notice wrap" id="about"><div class="notice-mark">i</div><div><b>Respect creators. Use media responsibly.</b><p>Platform links may require official APIs, account authorization, or the platform's own download feature. Do not download or redistribute content without permission. The direct downloader is restricted to domains configured by the site operator.</p></div></section>
+  </main>
+  <footer class="footer wrap"><a class="brand" href="#"><span class="brand-mark">P<span>↗</span></span><span><b>TOOLS URL</b><small>BY PANZ</small></span></a><span>© <span id="year"></span> PANZ. BUILT WITH INTENT.</span><a href="#tools">BACK TO TOP ↑</a></footer>
+  <script src="/app.js" defer></script>
+</body>
+</html>
